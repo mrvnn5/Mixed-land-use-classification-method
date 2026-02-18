@@ -1,2 +1,16 @@
-# Mixed-land-use-classification-method
-Method of classification of subzones and mixed-use zones in urban land use
+# Метод классификации подзон и зон смешанного использования в городском землепользовании
+
+## Актуальность
+...
+
+## Цель исследования
+...
+
+## Задачи
+...
+
+## Методы
+...
+
+## Планируемые результаты
+...
