@@ -12,7 +12,7 @@ def preprocess_territory(place: str = "Городской округ Сыкты�
     territory = territory_gdf.to_crs(local_crs)
 
     territory["area_m2"] = territory.geometry.area
-    territory["is_city"] = False
+    territory["is_city"] = True
     useful_columns = [c for c in [ "name", "is_city", "area_m2", "geometry"] if c in territory.columns]
     territory = territory[useful_columns]
     return territory
